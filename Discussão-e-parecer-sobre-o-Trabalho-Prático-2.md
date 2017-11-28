@@ -1,6 +1,6 @@
 Mapa de discussões de AVE. Preencher um slot "livre" com número do grupo:
 
-* 20:00 -- 
+* 20:00 -- Grupo 6
 * 20:15 -- 
 * 20:30 -- 
 * 20:45 -- 
